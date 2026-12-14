@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stacklok/toolhive-core/main/registry/types/data/upstream-registry.schema.json",
+  "version": "1.0.0",
+  "meta": {
+    "last_updated": "2026-12-14T07:30:00Z"
+  },
+  "data": {
+    "servers": [
+      {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.jrmatherly/deepwiki",
+        "title": "DeepWiki",
+        "description": "Ask questions about public GitHub repositories and read their generated documentation",
+        "version": "1.0.0",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.deepwiki.com/mcp"
+          }
+        ]
+      }
+    ]
+  }
+}
