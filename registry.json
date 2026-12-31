@@ -18,6 +18,19 @@
             "url": "https://mcp.deepwiki.com/mcp"
           }
         ]
+      },
+      {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.jrmatherly/altworthy",
+        "title": "Altworthy",
+        "description": "Find alternatives to Big Tech apps and compare ownership, prices and licenses with dated sources.",
+        "version": "1.0.0",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://altworthy.com/mcp"
+          }
+        ]
       }
     ]
   }
